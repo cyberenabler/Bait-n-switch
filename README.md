@@ -1,5 +1,4 @@
-# Bait-n-switch
-یہ دونوں پہلو ملا کر ایک مکمل ریڈمی بناتے ہیں، جس میں آپ کا پورٹ فولیو بھی چمکے گا اور دوسرے سیکھنے والوں کے لیے ایک عملی رہنمائی بھی ہوگی۔
+# Bait-n-switch۔
 Bait 'n' Switch: Azure Honeypot & SOC Analytics
 Overview (Recruiter Focus)
 A purposefully vulnerable Windows honeypot deployed in Azure to capture real-world internet telemetry. Acting as a SOC Analyst, I leveraged Microsoft Sentinel, KQL, and advanced digital forensics to analyze attacker techniques, log anomalies, and orchestrate security hardening.
